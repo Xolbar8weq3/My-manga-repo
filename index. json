@@ -1,42 +1,32 @@
 [
   {
     "name": "Site 1",
-    "pkg": "eu.kanade.tachiyomi.extension.ar.site1",
-    "version": "1.4.0",
-    "code": 1,
-    "lang": "ar",
-    "apk": "site1.apk"
+    "pkg": "site1.apk",
+    "version": 1,
+    "code": 1
   },
   {
     "name": "Site 2",
-    "pkg": "eu.kanade.tachiyomi.extension.ar.site2",
-    "version": "1.4.0",
-    "code": 1,
-    "lang": "ar",
-    "apk": "site2.apk"
+    "pkg": "site2.apk",
+    "version": 1,
+    "code": 1
   },
   {
     "name": "Site 3",
-    "pkg": "eu.kanade.tachiyomi.extension.ar.site3",
-    "version": "1.4.0",
-    "code": 1,
-    "lang": "ar",
-    "apk": "site3.apk"
+    "pkg": "site3.apk",
+    "version": 1,
+    "code": 1
   },
   {
     "name": "Site 4",
-    "pkg": "eu.kanade.tachiyomi.extension.ar.site4",
-    "version": "1.4.0",
-    "code": 1,
-    "lang": "ar",
-    "apk": "site4.apk"
+    "pkg": "site4.apk",
+    "version": 1,
+    "code": 1
   },
   {
     "name": "Site 5",
-    "pkg": "eu.kanade.tachiyomi.extension.ar.site5",
-    "version": "1.4.0",
-    "code": 1,
-    "lang": "ar",
-    "apk": "site5.apk"
+    "pkg": "site5.apk",
+    "version": 1,
+    "code": 1
   }
 ]
